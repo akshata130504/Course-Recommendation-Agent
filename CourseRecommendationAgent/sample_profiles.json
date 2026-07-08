@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Akshata",
+    "background": "Computer Science Graduate",
+    "skills": ["Java", "SQL", "Python"],
+    "goal": "Java Backend Developer"
+  },
+  {
+    "name": "Rahul",
+    "background": "Mechanical Engineer",
+    "skills": ["Python"],
+    "goal": "AI Engineer"
+  },
+  {
+    "name": "Sneha",
+    "background": "BCA Graduate",
+    "skills": ["SQL", "Excel"],
+    "goal": "Data Analyst"
+  },
+  {
+    "name": "Riya",
+    "background": "Computer Science Student",
+    "skills": ["HTML", "CSS"],
+    "goal": "Frontend Developer"
+  }
+]

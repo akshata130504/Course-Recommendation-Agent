@@ -1,0 +1,42 @@
+[
+  {
+    "course": "Java Collections",
+    "prerequisite": "Java Basics"
+  },
+  {
+    "course": "JDBC",
+    "prerequisite": "Java Collections"
+  },
+  {
+    "course": "Spring Boot",
+    "prerequisite": "JDBC"
+  },
+  {
+    "course": "REST APIs",
+    "prerequisite": "Spring Boot"
+  },
+  {
+    "course": "SQL Advanced",
+    "prerequisite": "SQL Basics"
+  },
+  {
+    "course": "Python for AI",
+    "prerequisite": "Python Basics"
+  },
+  {
+    "course": "Machine Learning",
+    "prerequisite": "Python for AI"
+  },
+  {
+    "course": "HTML & CSS",
+    "prerequisite": "None"
+  },
+  {
+    "course": "JavaScript",
+    "prerequisite": "HTML & CSS"
+  },
+  {
+    "course": "React",
+    "prerequisite": "JavaScript"
+  }
+]
